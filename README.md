@@ -58,8 +58,8 @@ It works with Claude Code wherever it runs on that PC: in a terminal, in the VS 
 
 ## Install
 
-1. Download **`ClaudeAlert.zip`** from the [latest release](../../releases/latest), or clone this repo.
-2. Extract the whole folder.
+1. Open the [latest release](../../releases/latest) and download **Source code (zip)**. You can also use the green **Code → Download ZIP** button on this page, or clone the repo.
+2. Extract the whole folder. Windows needs to be able to see `ClaudeAlert.ps1` next to `Install.cmd`, so don't run the installer from inside the zip.
 3. Double-click **`Install.cmd`**. If Windows SmartScreen asks, choose **More info → Run anyway**.
 4. Watch the top-left corner of your screen: a test alert should appear within a few seconds.
 
