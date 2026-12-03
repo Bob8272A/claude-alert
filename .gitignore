@@ -1,0 +1,6 @@
+install-log.txt
+widget.log
+widget.log.old
+config.json
+*.bak
+*.zip
